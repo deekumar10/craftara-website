@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Craftara | The Art You Can Hold</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+<header class="header">
+    <nav class="navbar">
+        <a href="#home" class="brand">
+            <img src="images/logo.jpeg" alt="Craftara Logo" style="width:65px;height:65px;border-radius:50%;object-fit:cover;">
+            Craftara
+        </a>
+
+        <button class="menu-toggle" id="menu-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+
+        <ul class="nav-links" id="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#products">Shop</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <span class="eyebrow">PERSONAL • HANDMADE • UNIQUE</span>
+
+            <h1>The Art You Can Hold ✨</h1>
+
+            <p>Discover personalised creations, meaningful gifts and beautiful keepsakes made with care.</p>
+
+            <a href="#products" class="btn">Explore Collection</a>
+            <a href="#about" class="btn btn-outline">Our Story</a>
+        </div>
+
+        <div class="hero-image">
+            <img src="images/photfr1.jpeg" alt="Craftara floral resin photo frame">
+        </div>
+    </section>
+
+    <section class="benefits">
+        <div>🌸 Personalised Creations</div>
+        <div>🎁 Thoughtful Gifts</div>
+        <div>🤍 Made with Care</div>
+        <div>📦 Shipping Available</div>
+    </section>
+
+    <section class="products section" id="products">
+
+        <div class="section-heading">
+            <span class="eyebrow">MADE FOR YOU</span>
+            <h2>Explore Our Collection</h2>
+            <p>Find something special for yourself or someone you love.</p>
+        </div>
+
+        <div class="filters" id="filters">
+            <button class="filter-btn active" data-category="all">All Products</button>
+            <button class="filter-btn" data-category="keychains">Keychains</button>
+            <button class="filter-btn" data-category="frames">Photo Frames</button>
+            <button class="filter-btn" data-category="plaques">Name Plaques</button>
+            <button class="filter-btn" data-category="combos">Gift Combos</button>
+            <button class="filter-btn" data-category="collectibles">Collectibles</button>
+        </div>
+
+        <div class="product-grid" id="product-grid"></div>
+
+    </section>
+
+    <section class="about section" id="about">
+
+        <div class="section-heading">
+            <span class="eyebrow">BEHIND THE CREATIONS</span>
+            <h2>Our Story</h2>
+        </div>
+
+        <div class="about-content">
+
+            <div class="about-image">
+                <img src="images/logo.jpeg" alt="Craftara brand logo" style="max-width:100%;border-radius:20px;">
+            </div>
+
+            <div class="about-text">
+                <h2>Small Creations, Special Memories</h2>
+
+                <p>Craftara is a small creative business based in Hyderabad, bringing together art, personalisation and thoughtful gifting.</p>
+
+                <p>From customised resin keychains and floral name plaques to beautiful photo frames, our creations celebrate individuality and meaningful moments.</p>
+
+                <p>We believe that the most special gifts are the ones that carry a personal touch.</p>
+
+                <a href="#products" class="btn">Discover Our Creations</a>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="section" id="how-to-order">
+
+        <div class="section-heading">
+            <span class="eyebrow">SIMPLE AND PERSONAL</span>
+            <h2>How to Order</h2>
+            <p>Your next special gift is just a few steps away.</p>
+        </div>
+
+        <div class="steps">
+
+            <div class="step">
+                <h3>01. Choose Your Product</h3>
+                <p>Explore our collection and select your favourite creation.</p>
+            </div>
+
+            <div class="step">
+                <h3>02. Personalise It</h3>
+                <p>Share your preferred name, design or customisation details where available.</p>
+            </div>
+
+            <div class="step">
+                <h3>03. Message Us</h3>
+                <p>Contact us through Instagram to confirm your order and delivery charges.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="contact section" id="contact">
+
+        <div class="section-heading">
+            <span class="eyebrow">LET'S CONNECT</span>
+            <h2>Get in Touch</h2>
+
+            <p>Have a question, a custom design idea or want to place an order? We would love to hear from you!</p>
+
+            <p>📍 Hyderabad, India</p>
+
+            <p>Instagram: @the.craftara</p>
+
+            <a href="https://www.instagram.com/the.craftara/" class="btn" target="_blank" rel="noopener noreferrer">
+                Message Us on Instagram
+            </a>
+
+        </div>
+
+    </section>
+
+</main>
+
+<dialog class="product-modal" id="product-modal">
+
+    <button class="close-modal" id="close-modal" aria-label="Close product details">✕</button>
+
+    <div id="modal-content"></div>
+
+</dialog>
+
+<footer>
+    <h2>Craftara</h2>
+    <p>The art you can hold ✨</p>
+
+    <a href="https://www.instagram.com/the.craftara/" target="_blank" rel="noopener noreferrer">Instagram</a>
+
+    <p>&copy; 2026 Craftara. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
